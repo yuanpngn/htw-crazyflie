@@ -1,0 +1,18 @@
+[submodule "lib/crazyflie-lib-python"]
+	path = lib/crazyflie-lib-python
+	url = https://github.com/bitcraze/crazyflie-lib-python.git
+[submodule "lib/crazyflie-clients-python"]
+	path = lib/crazyflie-clients-python
+	url = https://github.com/bitcraze/crazyflie-clients-python.git
+[submodule "lib/crazyflie-firmware"]
+	path = lib/crazyflie-firmware
+	url = https://github.com/bitcraze/crazyflie-firmware.git
+[submodule "lib/crazyradio-firmware"]
+	path = lib/crazyradio-firmware
+	url = https://github.com/bitcraze/crazyradio-firmware.git
+[submodule "lib/bitcraze-vm"]
+	path = lib/bitcraze-vm
+	url = https://github.com/bitcraze/bitcraze-vm.git
+[submodule "lib/crazyflie-simulation"]
+	path = lib/crazyflie-simulation
+	url = https://github.com/bitcraze/crazyflie-simulation.git
