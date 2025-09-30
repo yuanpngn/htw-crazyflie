@@ -25,7 +25,7 @@ from cflib.positioning.motion_commander import MotionCommander
 from cflib.utils import uri_helper
 
 # setting the radio link for communication with the quadcopter
-URI = uri_helper.uri_from_env(default='radio://0/80/2M/E7E7E7E7E3')
+URI = uri_helper.uri_from_env(default='radio://0/80/2M')
 
 # setting the logging mode, for displaying console printouts of the set importance
 # The "DEBUG"-Mode gives way more Information if needed
